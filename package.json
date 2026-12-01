@@ -39,9 +39,9 @@
     "@metrics/client": "2.5.5"
   },
   "devDependencies": {
-    "@eik/eslint-config": "2.0.20",
+    "@eik/eslint-config": "2.0.21",
     "@eik/prettier-config": "1.0.2",
-    "@eik/semantic-release-config": "1.0.20",
+    "@eik/semantic-release-config": "1.0.21",
     "@eik/typescript-config": "1.0.2",
     "@types/readable-stream": "4.0.25",
     "eslint": "10.4.0",
