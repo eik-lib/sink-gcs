@@ -44,7 +44,7 @@
     "@eik/semantic-release-config": "1.0.21",
     "@eik/typescript-config": "1.0.2",
     "@types/readable-stream": "4.0.25",
-    "eslint": "10.4.0",
+    "eslint": "10.16.0",
     "npm-run-all2": "9.0.4",
     "prettier": "3.8.3",
     "semantic-release": "25.0.9",
