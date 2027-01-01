@@ -33,7 +33,7 @@
   },
   "homepage": "https://github.com/eik-lib/sink-gcs#readme",
   "dependencies": {
-    "@eik/common": "5.2.2",
+    "@eik/common": "5.2.3",
     "@eik/sink": "1.4.0",
     "@google-cloud/storage": "8.4.0",
     "@metrics/client": "2.5.5"
