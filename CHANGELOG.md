@@ -1,3 +1,10 @@
+## [3.4.6](https://github.com/eik-lib/sink-gcs/compare/v3.4.5...v3.4.6) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @eik/common to v5.2.3 ([#423](https://github.com/eik-lib/sink-gcs/issues/423)) ([aa6aae7](https://github.com/eik-lib/sink-gcs/commit/aa6aae7a2abfa6d4da738b3f96d73f07784c4d3a))
+
 ## [3.4.5](https://github.com/eik-lib/sink-gcs/compare/v3.4.4...v3.4.5) (2026-11-03)
 
 
